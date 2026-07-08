@@ -1,0 +1,6 @@
+{
+  "name": "AI Health Supply Chain Hub",
+  "description": "AI-driven health center operations, medicine demand forecasting, patient footfall prediction, bed availability alerts, and resource redistribution recommendation system.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
