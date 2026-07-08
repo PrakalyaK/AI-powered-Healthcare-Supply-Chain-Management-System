@@ -1,6 +1,3 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
 # 🏥 AI Health Supply Chain Hub
 
 An AI-powered healthcare inventory and supply chain management platform that helps hospitals efficiently manage medicine stock, optimize resource allocation, and monitor medicine transfers in real time.
